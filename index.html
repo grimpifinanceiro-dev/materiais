@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Materiais grátis — Clube do Financeiro</title>
+<title>Materiais grátis do Clube do Financeiro</title>
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Exo+2:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#07090D;--card:#0E141B;--borda:#1D2733;--ink:#E8EEF4;--ink2:#93A4B5;--ciano:#0891B2;--cianoTxt:#2FB6D9}
@@ -27,6 +27,10 @@ button:disabled{opacity:.6;cursor:wait}
 .mat:hover{border-color:var(--ciano)}
 .mat small{display:block;color:var(--ink2);font-size:12px;margin-top:3px}
 .ok{font-size:14px;color:var(--ink2);margin-top:10px;line-height:1.5}
+.ok a{color:var(--cianoTxt);text-decoration:none;font-weight:600}
+.kit{background:#0A0F15;border:1px dashed var(--borda);border-radius:12px;padding:14px 16px;
+     margin-bottom:12px;text-align:left;font-size:13.5px;color:var(--ink2);line-height:1.55}
+.kit b{color:var(--ink);font-weight:600}
 </style>
 </head>
 <body>
@@ -35,26 +39,30 @@ button:disabled{opacity:.6;cursor:wait}
 
   <div id="form">
     <h1>MATERIAIS DO CLUBE</h1>
-    <div class="sub">Dashboard com IA + Cobrança Automática: planilhas modelo, scripts e passo a passo — direto no seu e-mail, de graça.</div>
+    <div class="sub">Dashboard com IA, Cobrança Automática e Reforma Tributária: planilhas modelo, scripts e passo a passo, direto no seu e-mail, de graça.</div>
     <input id="nome" type="text" placeholder="Seu nome" autocomplete="name">
     <input id="email" type="email" placeholder="Seu melhor e-mail" autocomplete="email">
     <input id="site" class="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button id="btn" onclick="enviar()">QUERO O MATERIAL</button>
     <div class="erro" id="erro"></div>
-    <div class="lgpd">Ao continuar, você aceita receber e-mails do Clube do Financeiro. Sem spam — é só cancelar quando quiser.</div>
+    <div class="lgpd">Ao continuar, você aceita receber e-mails do Clube do Financeiro. Sem spam, é só cancelar quando quiser.</div>
   </div>
 
   <div id="sucesso">
     <h1>MATERIAL LIBERADO ✓</h1>
-    <div class="sub">Clique para acessar — e mandei tudo no seu e-mail também.</div>
+    <div class="sub">Clique para acessar. Mandei tudo no seu e-mail também.</div>
     <div class="sec" style="margin-top:6px">📊 DASHBOARD COM IA · EP. 02</div>
     <a class="mat" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1xJqnwqkm3hPyaxmkzxAdwvojQqtKySKj6qikXtWgs6A/edit">📄 Planilha modelo<small>abra e faça: Arquivo → Fazer uma cópia</small></a>
     <a class="mat" target="_blank" rel="noopener" href="https://drive.google.com/file/d/14IZAnrxZF2DZYbwSZPZAMJg04cxwWtw5/view">📜 Script do painel (Code.gs)<small>copie o conteúdo inteiro</small></a>
     <a class="mat" target="_blank" rel="noopener" href="https://docs.google.com/document/d/1iUMo6VHj0HNSgjS2aJLGJgbNvFwIumG7GxaEeQdEgu8/edit">🗺️ Passo a passo completo<small>os 12 passos + dúvidas comuns</small></a>
     <div class="sec">🤖 COBRANÇA AUTOMÁTICA · EP. 03</div>
-    <a class="mat" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1a2a7u71eqeumxOqJpKCx6v3X2ZC9WS_kGLcR0PcFhAA/edit">📄 Planilha modelo — Contas a Receber<small>abra e faça: Arquivo → Fazer uma cópia</small></a>
+    <a class="mat" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1a2a7u71eqeumxOqJpKCx6v3X2ZC9WS_kGLcR0PcFhAA/edit">📄 Planilha modelo de Contas a Receber<small>abra e faça: Arquivo → Fazer uma cópia</small></a>
     <a class="mat" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1EDDAjJ5idE8LBzMpQG97VlCtVnnPUsTg/view">📜 Script da cobrança (CobrancaAutomatica.gs)<small>copie o conteúdo inteiro</small></a>
     <a class="mat" target="_blank" rel="noopener" href="https://docs.google.com/document/d/1zxWQq2VtRej4y4FgYHw2q1f7EAkSn3aPUcfR6oNwAp4/edit">🗺️ Passo a passo + textos da régua<small>instalação, ajustes e os 3 e-mails prontos</small></a>
+    <div class="sec">📐 REFORMA TRIBUTÁRIA · NOVO</div>
+    <a class="mat" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1eHkpYGqYmBcds9qr_VetBLpdKa9X_mWGV8S_YWRWZdQ/copy">📋 Checklist da Transição Tributária<small>28 itens, mapa de ações e painel de prontidão. Clique e confirme Fazer uma cópia</small></a>
+    <div class="kit">O material completo está no <b>módulo novo de Reforma Tributária do Kit do BPO</b>: apresentação em PDF com 17 páginas, Simulador de nota fiscal e o Checklist, todos em Google Sheets e em Excel.
+      <a href="https://clubedofinanceiro.com.br/cdf" target="_blank" rel="noopener" style="color:var(--cianoTxt);text-decoration:none;font-weight:600">Conhecer o Kit</a></div>
     <div class="ok">Dica: salva este link nos favoritos pra voltar quando for aplicar.</div>
   </div>
 </div>
@@ -73,7 +81,7 @@ function enviar(){
   var email = document.getElementById("email").value.trim();
   var erro  = document.getElementById("erro");
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    erro.textContent = "Confere o e-mail — parece incompleto.";
+    erro.textContent = "Confere o e-mail, parece incompleto.";
     erro.style.display = "block";
     return;
   }
